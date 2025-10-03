@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="color-scheme" content="dark">
+    <title>Ostuni ←→ Villa Castelli</title>
+	<style>
+		html, body {
+			background: #1e1e22;
+			color: whitesmoke;
+			font-family: 'Roboto', sans-serif;
+		}
+		.flex, .list, .ticket, .ticket>div {
+			display: -ms-flex;
+			display: flex;
+		}
+		.list, .ticket {
+			gap: 1em;
+		}
+		.vertical, .ticket {
+			flex-direction: column;
+		}
+		.ticket {
+			padding: 1em 2em;
+			border-radius: 4px;
+			border: 1px solid #333;
+		}
+		.ticket>div {
+			justify-content: space-between;
+		}
+		.fse, [company=fse] h2 {
+			color: #ff0000;
+		}
+		.ctp, [company=ctp] h2 {
+			color: #757A43;
+			color: #00476f;
+		}
+		h2, h3 { margin: 0; }
+		main {
+			max-width: 80ch;
+			margin: 0 auto;
+		}
+	</style>
+  </head>
+  <body>
+    <main>
+		<center>
+		<p>I biglietti FSE sono acquistabili solo online o al bar Café Noir a Ostuni,</p>
+		<p>I biglietti CTP sono acquistabili al tabacchi di Viale Pola vicino Zurlo, online o sul mezzo con sovrapprezzo di 0,50 €.</p>
+		</center>
+
+		<ul id="tickets" class="list vertical">
+			<li class="ticket" company="fse" from="Ostuni" exit="Villa Castelli" to="Taranto">
+			<div>
+				<h2>12:45</h2>
+				<h3>13:15</h3>
+				<h2>1,70 €</h2>
+			</div>
+			<div>
+				<span>Ostuni Scientifico</span>
+				<span>Villa Castelli</span>
+				<span style="width: 10ch"></span>
+			</div>
+			</li>
+			<li class="ticket" company="fse" from="Ostuni" exit="Villa Castelli" to="Taranto">
+			<div>
+				<h2>15:25</h2>
+				<h3>16:00</h3>
+				<h2>1,70 €</h2>
+			</div>
+			<div>
+				<span>Ostuni Scientifico</span>
+				<span>Villa Castelli</span>
+				<span style="width: 10ch"></span>
+			</div>
+			</li>
+			<li class="ticket" company="fse" from="Ostuni" exit="Villa Castelli" to="Taranto">
+			<div>
+				<h2>18:40</h2>
+				<h3>19:10</h3>
+				<h2>1,70 €</h2>
+			</div>
+			<div>
+				<span>Ostuni Scientifico</span>
+				<span>Villa Castelli</span>
+				<span style="width: 10ch"></span>
+			</div>
+			</li>
+			<li class="ticket" company="ctp" from="Ostuni" exit="Villa Castelli" to="Taranto">
+			<div>
+				<h2>20:50</h2>
+				<h3>21:35</h3>
+				<h2>2,10 €</h2>
+			</div>
+			<div>
+				<span>Ostuni Scientifico</span>
+				<span>Villa Castelli</span>
+				<span style="width: 10ch"></span>
+			</div>
+			</li>
+			<li class="ticket" company="fse" from="Taranto" join="Villa Castelli" to="Ostuni">
+			<div>
+				<h3>21:35</h3>
+				<h2>22:15</h2>
+				<h2>1,70 €</h2>
+			</div>
+			<div>
+				<span>Villa Castelli SP24</span>
+				<span>Ostuni Scientifico</span>
+				<span style="width: 9ch"></span>
+			</div>
+			</li>
+			<li class="ticket" company="ctp" from="Taranto" join="Villa Castelli" to="Ostuni">
+			<div>
+				<h3>0:25</h3>
+				<h2>1:07</h2>
+				<h2>2,10 €</h2>
+			</div>
+			<div>
+				<span>Villa Castelli SP24</span>
+				<span>Ostuni Scientifico</span>
+				<span style="width: 9ch"></span>
+			</div>
+			</li>
+		</ul>
+	</main>
+  </body>
+</html>
